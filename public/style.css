@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f6f7fb; color: #1b1d29; }
+@media (prefers-color-scheme: dark) { body { background: #12131a; color: #e8e9f1; } .notes li { background: #1d1f2b; } }
+.wrap { max-width: 36rem; margin-inline: auto; padding: 4rem 1.25rem; }
+h1 { font-size: 2.25rem; margin: 0; }
+.sub { opacity: .7; margin-block: .25rem 2rem; }
+.notes { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+.notes li { background: #fff; border-radius: .75rem; padding: 1rem 1.25rem; box-shadow: 0 1px 3px rgb(0 0 0 / .08); display: flex; gap: .75rem; align-items: center; }
+.notes li.done span { text-decoration: line-through; opacity: .55; }
+.dot { inline-size: .75rem; block-size: .75rem; border-radius: 50%; background: #6c5ce7; flex: none; }
+.done .dot { background: #2ecc71; }
+.stats { margin-block-start: 1.5rem; opacity: .7; }
