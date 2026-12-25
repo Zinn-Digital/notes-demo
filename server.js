@@ -19,8 +19,7 @@ function route(req, res) {
   const url = new URL(req.url, "http://localhost");
   if (url.pathname === "/api/notes") return send(res, 200, notes);
   if (url.pathname === "/api/stats") {
-    // Bug on purpose: `done` is misspelled, so this throws and the API answers 500.
-    const open = notes.filter((n) => !n.dnoe.valueOf()).length;
+    const open = notes.filter((n) => !n.done).length;
     return send(res, 200, { open, total: notes.length });
   }
   if (url.pathname === "/healthz") return send(res, 200, { ok: true });
